@@ -1,3 +1,5 @@
+### Summary on abilities scores
+
 Note: Read [here](https://www.starjammersrd.com/the-basics/ability-scores/#Ability_Descriptions) for full description on ability scores
 
 **Strength** - Melee attack, thrown weapons (such as grenades), Athletics, Strength checks (for breaking down doors etc.), gear carry
@@ -26,22 +28,34 @@ Modifier = floor((Ability Score - 10)/2). Then d20 roll + relevant modifier.
 
 Changes from Starfinder: we're only using 5 free points at the end, not 10, and we're not doing themes.
 
+## Races
+
 ### Earthers
 
-**4HP, +2 to any 1 ability** [Vanir class]
+Well balanced and adaptable.
+
+Following the collapse of global state order in the 22nd century, earth stabilized with two effective classes, each with 50% representation control in a governing global senate. The Aesyrs represented the business class and were responsible for all economics, space infrastructure, and technology programs. They also represent about 5% of the population, and determine food and grant subsidies to the Vanir class. The Vanir class is responsible for public works and housing. They represent about 95% of Earth's population
+
+**4 HP, +2 to any 1 ability** [Vanir class]
 
 OR
 
-**4HP, +1 to any 1 ability, +1000credits** [Aesyr class]
+**4 HP, +1 to any 1 ability, +1000 credits** [Aesyr class]
 
-### Martians
+**Bonus Feat** Earthers select one extra feat at 1st level.
+
+**Skilled** Earthers gain an additional skill rank at 1st level and each level thereafter.
+
+## Martians
 
 **
 
+**Kinship** +2 to Diplomacy checks against other Martians. -2 to Bluff checks against other Martians.
+
 ### Belters (Ysoki)
 
-**2HP, +2dex, +2int, -2str**
+**2 HP, +2 dex, +2 int, -2 str**
 
 ### Jovians (Vesk)
 
-**6HP, +2 str, +2con, -2int** 
+**6 HP, +2 str, +2 con, -2 int** 
