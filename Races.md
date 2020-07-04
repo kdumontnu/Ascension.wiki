@@ -6,9 +6,7 @@ Dexterity - Ranged attack, such as projectile weapons and energy weapons, Armor,
 
 Constitution - Stamina (which is basically health in SF), Fortitude saves (to resist diseases, poisons, and similar threats)
 
-Intelligence - Number of skill ranks gained each level, though your character always gets at least 1 skill rank per level
-
-Computers, Culture, Engineering, Life Science, Medicine, Physical Science, and some Profession skill checks
+Intelligence - Number of skill ranks gained each level, Computers, Culture, Engineering, Life Science, Medicine, Physical Science, and some Profession skill checks
 
 Wisdom - Will saving throws (for defending against things like magical mind control), Perception, Sense Motive, Survival, and some Profession skill checks
 
