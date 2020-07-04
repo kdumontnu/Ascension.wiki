@@ -14,10 +14,15 @@ Note: Read [here](https://www.starjammersrd.com/the-basics/ability-scores/#Abili
 
 
 To get starting ability scores:
+
 Ability scores start at 10. 
 Add/subtract score based on race below. 
 Add 5 total additional points across any mix of abilities (up to max 18 on any ability). 
 Add any augmentations if they benefit abilities.
+
+To get from ability score to dice-rolls:
+
+Modifier = floor((Ability Score - 10)/2). Then d20 roll + relevant modifier.
 
 Changes from Starfinder: we're only using 5 free points at the end, not 10, and we're not doing themes.
 
