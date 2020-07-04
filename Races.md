@@ -34,21 +34,25 @@ Changes from Starfinder: we're only using 5 free points at the end, not 10, and 
 
 Well balanced and adaptable.
 
-Following the collapse of global state order in the 22nd century, earth stabilized with two effective classes, each with 50% representation control in a governing global senate. The Aesyrs represented the business class and were responsible for all economics, space infrastructure, and technology programs. They also represent about 5% of the population, and determine food and grant subsidies to the Vanir class. The Vanir class is responsible for public works and housing. They represent about 95% of Earth's population
+Following the collapse of global state order in the 22nd century, earth unified under two effective classes, each with 50% representation control in a governing global senate. The Aesyrs represented the business class and were responsible for all economics, space infrastructure, and technology programs. Highly educated and well connected, they represent about 5% of the population and are responsible for providing food grant subsidies to the Vanir class. The Vanir class is responsible for public works and housing. They represent about 95% of Earth's population. Life as a Vanir is tough, and many deal in black-market or bootleg work to supplement the ever-meager food distribution. There are still underground Vanir rebel groups that reject the class system; some using political activism, some using more raucous methods.
 
-**4 HP, +2 to any 1 ability** [Vanir class]
-
-OR
-
-**4 HP, +1 to any 1 ability, +1000 credits** [Aesyr class]
+**4 HP, +2 to any 1 ability** 
 
 **Bonus Feat** Earthers select one extra feat at 1st level.
 
 **Skilled** Earthers gain an additional skill rank at 1st level and each level thereafter.
 
+[Aesyr class only]
+
+**+1000 credits** 
+
+[Vanir class only]
+
+**+2 con**
+
 ## Martians
 
-**
+**4 HP, +2 dex, +2 cha, -2 con**
 
 **Kinship** +2 to Diplomacy checks against other Martians. -2 to Bluff checks against other Martians.
 
