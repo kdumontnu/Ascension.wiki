@@ -2,6 +2,8 @@ Note: Read [here](https://www.starjammersrd.com/the-basics/ability-scores/#Abili
 
 ### Earthers
 
+**4HP, +2 to any 1 ability**
+
 
 
 ### Martians
