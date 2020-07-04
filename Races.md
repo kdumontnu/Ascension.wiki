@@ -1,12 +1,19 @@
 Note: Read [here](https://www.starjammersrd.com/the-basics/ability-scores/#Ability_Descriptions) for full description on ability scores
 
 Strength - Melee attack, thrown weapons (such as grenades), Athletics, Strength checks (for breaking down doors etc.), gear carry
-Dexterity - Ranged attack, such as projectile weapons and energy weapons, Armor, Reflex saving throws (for leaping out of harm’s way), Acrobatics, Sleight of Hand, and Stealth skill checks.
-Constitution - Stamina (which is basically health in SF), Fortitude saves (to resist diseases, poisons, and similar threats).
-Intelligence - Number of skill ranks gained each level, though your character always gets at least 1 skill rank per level.
-Computers, Culture, Engineering, Life Science, Medicine, Physical Science, and some Profession skill checks.
-Wisdom - Will saving throws (for defending against things like magical mind control), Perception, Sense Motive, Survival, and some Profession skill checks.
+
+Dexterity - Ranged attack, such as projectile weapons and energy weapons, Armor, Reflex saving throws (for leaping out of harm’s way), Acrobatics, Sleight of Hand, and Stealth skill checks
+
+Constitution - Stamina (which is basically health in SF), Fortitude saves (to resist diseases, poisons, and similar threats)
+
+Intelligence - Number of skill ranks gained each level, though your character always gets at least 1 skill rank per level
+
+Computers, Culture, Engineering, Life Science, Medicine, Physical Science, and some Profession skill checks
+
+Wisdom - Will saving throws (for defending against things like magical mind control), Perception, Sense Motive, Survival, and some Profession skill checks
+
 Charisma - Bluff, Diplomacy, Disguise, Intimidate, and some Profession skill checks. Checks that represent attempts to influence others.
+
 
 To get starting ability scores:
 Ability scores start at 10. 
