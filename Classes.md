@@ -16,7 +16,7 @@ The operative has the skills to complete almost any mission requiring stealth an
 
 ## Worker | Miner
 
-TBD
+Strength + Culture Knowledge, good w/ melee [Specifices TBD]
 
 ## Doctor | Medic
 
