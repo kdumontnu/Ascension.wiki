@@ -7,5 +7,7 @@ Ascension is a modified version of Starfinder + The Expanse. Some key difference
  - More classes
 
 Extended Starfinder rules: https://glasstopgames.com/sfrpg/rules/
+
 Community Starfinder rules: https://www.starjammersrd.com/
+
 Starfinder Core Rulebook: https://thetrove.net/Books/Starfinder/Core/Starfinder%20-%20Core%20Rulebook.pdf
