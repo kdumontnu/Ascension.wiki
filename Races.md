@@ -28,9 +28,7 @@ Modifier = floor((Ability Score - 10)/2). Then d20 roll + relevant modifier.
 
 Changes from Starfinder: we're only using 5 free points at the end, not 10, and we're not doing themes.
 
-## Races
-
-### Earthers
+## Earthers
 
 Well balanced and adaptable.
 
@@ -52,7 +50,7 @@ avg 5-6ft tall
 
 **+2 con**
 
-### Martians
+## Martians
 
 Intelligent and community-driven.
 
@@ -74,7 +72,7 @@ OR
 
 **Rugged** Some Martians express their passion for learning by focusing on physical training rather than on academic pursuits. Gain [Toughness](https://www.starjammersrd.com/feats/general-feats/toughness/) as a bonus feat. This replaces student.
 
-### Belters
+## Belters
 
 Stalky but nimble, belters are well-adapted to low-g environments and can move about with ease.
 
@@ -92,11 +90,13 @@ avg 7-8ft tall
 
 **Bio-Reliance** recieve +2 bonus to Life Science checks.
 
-### Jovians
+## Jovians
 
 Burly, strong, and loyal to their guilds.
 
 Just as low-g has caused the belters to grow, 2.5-g on Jupiter has stunted the growth of Jovians. Their short, burly stature makes the hard-work of mining the gas-giant tolerable. All jovians belong to one of 8 guilds (Friggen, Balderen, Freyan, Freyren, Heimdallen, Helen, Vidaren, Valen). The guilds each get a representative in the Jovian mining council, but compete fiercely for mining rights, pushing ever deeper into the jovian atmosphere. Each of these communities live in hovering cities. Because their cities are enveloped in combustible gas, electricity is strictly controlled in jovian settlements. Jovians light their settlements using constantly flowing luminescent compounds and rely heavily on manual labor, blunt instruments, and steam + chemically-powered machinery. 
+
+avg 5ft tall
 
 **6 HP, +2 str, +2 con, -2 int** 
 
