@@ -10,7 +10,7 @@ Note: Read [here](https://www.starjammersrd.com/the-basics/ability-scores/#Abili
 
 **Intelligence** - Number of skill ranks gained each level, Computers, Culture, Engineering, Life Science, Medicine, Physical Science, and some Profession skill checks
 
-**Wisdom** - Will saving throws (for defending against things like magical mind control), Perception, Sense Motive, Survival, and some Profession skill checks
+**Wisdom** - Will saving throws (for defending against things like mind control), Perception, Sense Motive, Survival, and some Profession skill checks
 
 **Charisma** - Bluff, Diplomacy, Disguise, Intimidate, and some Profession skill checks. Checks that represent attempts to influence others.
 
