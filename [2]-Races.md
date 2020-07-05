@@ -32,7 +32,7 @@ Changes from Starfinder: we're only using 5 free points at the end, not 10, and 
 
 Well balanced and adaptable.
 
-Following the collapse of global state order in the 22nd century, earth unified under two effective classes, each with 50% representation control in a governing global senate. The Aesyrs represented the business class and were responsible for all economics, space infrastructure, and technology programs. Highly educated and well connected, they represent about 5% of the population and are responsible for providing food grant subsidies to the Vanir class. The Vanir class is responsible for public works and housing. They represent about 95% of Earth's population. Life as a Vanir is tough, and many deal in black-market or bootleg work to supplement the ever-meager food distribution. There are still underground Vanir rebel groups that reject the class system; some using political activism, some using more raucous methods.
+Following the collapse of global state order in the 22nd century, earth unified under two effective classes, each with 50% representation in a governing global senate. The Aesyrs represented the business class and were responsible for all economics, space infrastructure, and technology programs. Highly educated and well connected, they represent about 5% of the population and are responsible for providing food grant subsidies to the Vanir class. The Vanir class is responsible for public works and housing. They represent about 95% of Earth's population. Life as a Vanir is tough, and many deal in black-market or bootleg work to supplement the ever-meager food distribution. There are still underground Vanir rebel groups that reject the class system; some using political activism, some using more raucous methods.
 
 avg 5-6ft tall
 
@@ -54,7 +54,7 @@ avg 5-6ft tall
 
 Intelligent and community-driven.
 
-In order to give their state the highest chance of survival, Martians focus intensely on education and community dependence. Science and technology have become their focus in order to terraform their planet. Martians rely on their government to determine most aspects of day-to-day life. Liberty is a small price to pay for the success of the commune. 
+In order to give their state the highest chance of survival, Martians focus intensely on education and community dependence. Science and technology have become their focus in order to terraform their planet. Martians rely on their government to determine most aspects of day-to-day life. For martians, giving up personal liberty is a small price to pay for the success of the commune. 
 
 avg 6-7ft tall
 
@@ -64,7 +64,7 @@ avg 6-7ft tall
 
 **Communalism** Martians are used to working with others as part of a team. Once per day, as long as an ally is within 10 feet, can roll a single attack roll or skill check twice and take the higher result.
 
-**Adapted** Require 50% less oxygen (Note: generally you will be in an oxygenated environment, but these systems can fail). 
+**Adapted** Require 50% less oxygen (Note: generally you will be in an oxygenated environment, but in emergency situations might need to hold your breath). 
 
 **Student** Martians love to learn, and receive a +2 bonus to any two skills of their choice.
 
@@ -74,9 +74,9 @@ OR
 
 ## Belters
 
-Stalky but nimble, belters are well-adapted to low-g environments and can move about with ease.
+Stalky but nimble, belters are well adapted to low-g environments and can move about with ease.
 
-Centuries of isolation in the main asteroid belt have taken their toll on the belter physique. Pale skin and incredibly slender build and long fingers, belters can move about in low-g with ease. To survive the inhospitable environment belter communities turned to bio-farming for survival, using bacteria to produce vitamins, minerals, and medicines. They consider themselves the original settlers of the outer solarsystem, refering to each other as Beltalowda (belter collective). However, most other races have taken to referring to them less-amicably as "Skraelings". They have no official government, but the Belt Mining Union handles all domestic and inter-planetary disputes. 
+Centuries of isolation in the main asteroid belt have taken their toll on the belter physique. Pale skin and incredibly slender build and long fingers, belters can move about in low-g with ease. To survive the inhospitable environment belter communities turned to bio-farming for survival, using bacteria to produce vitamins, minerals, and medicines. They consider themselves the original settlers of the outer solar system, referring to each other as Beltalowda (belter collective). However, other races have taken to referring to them less-amicably as "Skraelings". They have no official government, but the Belt Mining Union handles all domestic and inter-planetary disputes. 
 
 avg 7-8ft tall
 
@@ -92,9 +92,9 @@ avg 7-8ft tall
 
 ## Jovians
 
-Burly, strong, and loyal to their guilds.
+Strong and loyal to their guild.
 
-Just as low-g has caused the belters to grow, 2.5-g on Jupiter has stunted the growth of Jovians. Their short, burly stature makes the hard-work of mining the gas-giant tolerable. All jovians belong to one of 8 guilds (Friggen, Balderen, Freyan, Freyren, Heimdallen, Helen, Vidaren, Valen). The guilds each get a representative in the Jovian mining council, but compete fiercely for mining rights, pushing ever deeper into the jovian atmosphere. Each of these communities live in hovering cities. Because their cities are enveloped in combustible gas, electricity is strictly controlled in jovian settlements. Jovians light their settlements using constantly flowing luminescent compounds and rely heavily on manual labor, blunt instruments, and steam + chemically-powered machinery. 
+Just as low-g has caused the belters to grow, 2.5g on Jupiter has stunted the growth of jovians. Their short, burly stature makes the hard-work of mining the gas-giant tolerable. All jovians belong to one of 8 guilds (Friggen, Balderen, Freyan, Freyren, Heimdallen, Helen, Vidaren, Valen). The guilds each elect a representative to the jovian mining council, but compete fiercely for mining rights, pushing ever deeper into the jovian atmosphere. Each of these communities live in hovering cities. Because their cities are enveloped in combustible gas, electricity is strictly controlled in jovian settlements. Jovians light their settlements using constantly flowing luminescent chemicals and rely heavily on manual labor, blunt instruments, and steam + chemically-powered machinery. 
 
 avg 5ft tall
 
