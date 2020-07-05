@@ -94,6 +94,8 @@ avg 7-8ft tall
 
 ### Jovians
 
+Burly, strong, and loyal to their guilds.
+
 Just as low-g has caused the belters to grow, 2.5-g on Jupiter has stunted the growth of Jovians. Their short, burly stature makes the hard-work of mining the gas-giant tolerable. All jovians belong to one of 8 guilds (Friggen, Balderen, Freyan, Freyren, Heimdallen, Helen, Vidaren, Valen). The guilds each get a representative in the Jovian mining council, but compete fiercely for mining rights, pushing ever deeper into the jovian atmosphere. Each of these communities live in hovering cities. Because their cities are enveloped in combustible gas, electricity is strictly controlled in jovian settlements. Jovians light their settlements using constantly flowing luminescent compounds and rely heavily on manual labor, blunt instruments, and steam + chemically-powered machinery. 
 
 **6 HP, +2 str, +2 con, -2 int** 
