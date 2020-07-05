@@ -52,14 +52,36 @@ Following the collapse of global state order in the 22nd century, earth unified 
 
 ### Martians
 
-**4 HP, +2 dex, +2 cha, -2 con**
+**4 HP, +2 wis, +2 int, -2 con**
 
 **Kinship** +2 to Diplomacy checks against other Martians. -2 to Bluff checks against other Martians.
 
-### Belters (Ysoki)
+**Communalism** Martians are used to working with others as part of a team. Once per day, as long as an ally is within 10 feet, can roll a single attack roll or skill check twice and take the higher result.
+
+**Adapted** Require 50% less oxygen (Note: generally you will be in an oxygenated environment, but these systems can fail). 
+
+**Student** Martians love to learn, and receive a +2 bonus to any two skills of their choice.
+
+OR
+
+**Rugged** Some Martians express their passion for learning by focusing on physical training rather than on academic pursuits. Gain [Toughness](https://www.starjammersrd.com/feats/general-feats/toughness/) as a bonus feat. This replaces student.
+
+### Belters
 
 **2 HP, +2 dex, +2 int, -2 str**
+
+**Kinship** +2 to Diplomacy checks against other Belters. -2 to Bluff checks against other Belters.
+
+**[Darkvision](https://www.starjammersrd.com/game-mastering/combat/#Darkvision)** see up to 60 ft in the dark.
+
+**Scrounger** receive a +2 bonus to [Engineering](https://www.starjammersrd.com/skills/#Engineering_Int_Trained_Only), [Stealth](https://www.starjammersrd.com/skills/#Stealth_Dex_Armor_Check_Penalty), and [Survival](https://www.starjammersrd.com/skills/#Survival_Wis) checks.
 
 ### Jovians (Vesk)
 
 **6 HP, +2 str, +2 con, -2 int** 
+
+**Armor Savant** Jovians use armor in a way that complements their uniquely sturdy physiology. When wearing armor, they gain a +1 racial bonus to AC. When they’re wearing heavy armor, their armor check penalty is 1 less severe than normal.
+
+**Fearless** Receive a +2 bonus to saving throws against fear effects.
+
+**Low-Light Vision** See in dim light as if it were normal light.
