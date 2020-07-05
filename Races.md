@@ -36,6 +36,8 @@ Well balanced and adaptable.
 
 Following the collapse of global state order in the 22nd century, earth unified under two effective classes, each with 50% representation control in a governing global senate. The Aesyrs represented the business class and were responsible for all economics, space infrastructure, and technology programs. Highly educated and well connected, they represent about 5% of the population and are responsible for providing food grant subsidies to the Vanir class. The Vanir class is responsible for public works and housing. They represent about 95% of Earth's population. Life as a Vanir is tough, and many deal in black-market or bootleg work to supplement the ever-meager food distribution. There are still underground Vanir rebel groups that reject the class system; some using political activism, some using more raucous methods.
 
+avg 5-6ft tall
+
 **4 HP, +2 to any 1 ability** 
 
 **Bonus Feat** Earthers select one extra feat at 1st level.
@@ -54,7 +56,9 @@ Following the collapse of global state order in the 22nd century, earth unified 
 
 Intelligent and community-driven.
 
-In order to give their state the highest chance of survival, Martians focus intensely on education and community dependence. Science and technology have become their focus in order to terraform their planet.
+In order to give their state the highest chance of survival, Martians focus intensely on education and community dependence. Science and technology have become their focus in order to terraform their planet. Martians rely on their government to determine most aspects of day-to-day life. Liberty is a small price to pay for the success of the commune. 
+
+avg 6-7ft tall
 
 **4 HP, +2 wis, +2 int, -2 con**
 
@@ -72,11 +76,15 @@ OR
 
 ### Belters
 
-Isolated for 
+Stalky but nimble, belters are well-adapted to low-g environments and can move about with ease.
 
-**2 HP, +2 dex, +2 int, -2 str**
+Centuries of isolation in the main asteroid belt have taken their toll on the belter physique. Pale skin and incredibly slender build and long fingers, belters can move about in low-g with ease. To survive the inhospitable environment belter communities turned to bio-farming for survival, using bacteria to produce vitamins, minerals, and medicines. They consider themselves the original settlers of the outer solarsystem, refering to each other as Beltalowda (belter collective). However, most other races have taken to referring to them less-amicably as "Skraelings". They have no official government, but the Belt Mining Union handles all domestic and inter-planetary disputes. 
 
-**Kinship** +2 to Diplomacy checks against other Belters. -2 to Bluff checks against other Belters.
+avg 7-8ft tall
+
+**2 HP, +2 dex, +2 int, -2 cha**
+
+**Kinship** +2 to Diplomacy checks against other belters. -2 to Bluff checks against other belters.
 
 **[Darkvision](https://www.starjammersrd.com/game-mastering/combat/#Darkvision)** see up to 60 ft in the dark.
 
@@ -86,6 +94,8 @@ Isolated for
 
 ### Jovians
 
+Just as low-g has caused the belters to grow, 2.5-g on Jupiter has stunted the growth of Jovians. Their short, burly stature makes the hard-work of mining the gas-giant tolerable. All jovians belong to one of 8 guilds (Friggen, Balderen, Freyan, Freyren, Heimdallen, Helen, Vidaren, Valen). The guilds each get a representative in the Jovian mining council, but compete fiercely for mining rights, pushing ever deeper into the jovian atmosphere. Each of these communities live in hovering cities. Because their cities are enveloped in combustible gas, electricity is strictly controlled in jovian settlements. Jovians light their settlements using constantly flowing luminescent compounds and rely heavily on manual labor, blunt instruments, and steam + chemically-powered machinery. 
+
 **6 HP, +2 str, +2 con, -2 int** 
 
 **Armor Savant** Jovians use armor in a way that complements their uniquely sturdy physiology. When wearing armor, they gain a +1 racial bonus to AC. When they’re wearing heavy armor, their armor check penalty is 1 less severe than normal.
@@ -93,3 +103,5 @@ Isolated for
 **Fearless** Receive a +2 bonus to saving throws against fear effects.
 
 **Low-Light Vision** See in dim light as if it were normal light.
+
+**Chemist** Receive +2 bonus to any chemistry checks.
