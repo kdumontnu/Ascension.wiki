@@ -76,7 +76,7 @@ OR
 
 **Scrounger** receive a +2 bonus to [Engineering](https://www.starjammersrd.com/skills/#Engineering_Int_Trained_Only), [Stealth](https://www.starjammersrd.com/skills/#Stealth_Dex_Armor_Check_Penalty), and [Survival](https://www.starjammersrd.com/skills/#Survival_Wis) checks.
 
-### Jovians (Vesk)
+### Jovians
 
 **6 HP, +2 str, +2 con, -2 int** 
 
