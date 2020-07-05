@@ -52,6 +52,10 @@ Following the collapse of global state order in the 22nd century, earth unified 
 
 ### Martians
 
+Intelligent and community-driven.
+
+In order to give their state the highest chance of survival, Martians focus intensely on education and community dependence. Science and technology have become their focus in order to terraform their planet.
+
 **4 HP, +2 wis, +2 int, -2 con**
 
 **Kinship** +2 to Diplomacy checks against other Martians. -2 to Bluff checks against other Martians.
@@ -68,6 +72,8 @@ OR
 
 ### Belters
 
+Isolated for 
+
 **2 HP, +2 dex, +2 int, -2 str**
 
 **Kinship** +2 to Diplomacy checks against other Belters. -2 to Bluff checks against other Belters.
@@ -75,6 +81,8 @@ OR
 **[Darkvision](https://www.starjammersrd.com/game-mastering/combat/#Darkvision)** see up to 60 ft in the dark.
 
 **Scrounger** receive a +2 bonus to [Engineering](https://www.starjammersrd.com/skills/#Engineering_Int_Trained_Only), [Stealth](https://www.starjammersrd.com/skills/#Stealth_Dex_Armor_Check_Penalty), and [Survival](https://www.starjammersrd.com/skills/#Survival_Wis) checks.
+
+**Bio-Reliance** recieve +2 bonus to Life Science checks.
 
 ### Jovians
 
