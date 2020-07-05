@@ -38,7 +38,7 @@ avg 5-6ft tall
 
 **4 HP, +2 to any 1 ability** 
 
-**Bonus Feat** Earthers select one extra feat at 1st level.
+**Bonus Feat** Earthers select one extra [feat](https://www.starjammersrd.com/feats/) at 1st level.
 
 **Skilled** Earthers gain an additional skill rank at 1st level and each level thereafter.
 
