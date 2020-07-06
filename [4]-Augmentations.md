@@ -5,6 +5,8 @@ These suck... I'll add more.
 
 ## Cybernetic
 
+Start with these:
+
 https://www.starjammersrd.com/equipment/augmentations/cybernetics/
 
 I think we'll get rid of the rule preventing multiple mods to one body part if it makes sense.
