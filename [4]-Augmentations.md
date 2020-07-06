@@ -1,7 +1,6 @@
 ## Biotech
 
 https://www.starjammersrd.com/equipment/augmentations/biotech/
-These suck... I'll add more. 
 
 ## Cybernetic
 
