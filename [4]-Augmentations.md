@@ -15,7 +15,7 @@ I think we'll get rid of the rule preventing multiple mods to one body part if i
 | Titanium Bones | 1 | 400 | Head, Torso, Legs, Arms |
 | Titanium Bones | 1 | 400 | Hands, Feet |
 | Targeting System | 2 | 300 | Eyes |
-| Auto-injection | 2 | 400 | Torso |
+| Auto-injection | 2 | 400 | Arm |
 | 5G connection | 3 | 500 | Brain |
 
 Embedded Encyclopedia - data link grants +1 to checks on nature?
@@ -26,6 +26,6 @@ Titanium Bones (head, torso, legs, arms) - replace vital skeletal structures wit
 
 Titanium Bones (hands, feet) - you are always considered armed and can deal 1d3 lethal damage with unarmed strikes and the attack doesn’t count as archaic.
 
-Auto-injection - Embed and automatically inject and stimulants you are carrying without requiring an action.
+Auto-injection - Embed and automatically inject [stimulants](http://thehiddentruth.info/player/equipment/items/medicinal) you are carrying without requiring an action.
 
 5G connection - 
