@@ -19,6 +19,7 @@ Gen 1 mods were humanity's first attempt at making our earth-adapted bodies more
 | Gills | Underwater breathing | |
 | Chameleon Skin | +2 to stealth | |
 | Regeneration | +1 SP every 30s minute (5 rounds of combat) up to max SP | | 
+| Enhanced hearing | +1 perception, +1 to sense motives | |
 
 **Side-effects**
 
