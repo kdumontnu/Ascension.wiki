@@ -20,6 +20,7 @@ Gen 1 mods were humanity's first attempt at making our earth-adapted bodies more
 | Chameleon Skin | +2 to stealth | |
 | Regeneration | +1 SP every 30s minute (5 rounds of combat) up to max SP | | 
 | Enhanced hearing | +1 perception, +1 to sense motives | |
+| Congeal | -{constitution mod}/2 to any bleed damage | |
 
 **Side-effects**
 
@@ -32,6 +33,8 @@ Gen 1 mods were humanity's first attempt at making our earth-adapted bodies more
 | Softened | -2 to athletics |
 | Clunky | -2 to stealth |
 | Disorienting | -2 to perception |
+| Blood-thinner | 1.5x any bleed damage |
+| Pale | 1.5x any burn damage |
 
 ### Gen 2
 
