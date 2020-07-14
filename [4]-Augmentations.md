@@ -6,7 +6,8 @@ There are two types of genetic modifications, gen 1 and gen 2.
 
 Gen 1 mods were humanity's first attempt at making our earth-adapted bodies more suitable to conditions on other planets. Largely derived from genetic material found in the natural Earthen world, these aggressive early genetic modifications were effective but came with significant side-effects. [Choose one mod from the benefits column and one from the side-effects column for each mod. Cost for any mod is 200 credits]
 
-** Benefits **
+**Benefits**
+
 | Name      | Effect | Description |
 | --------- | ----------- | -- |
 | Rino Skin | +2 to KAC | I've got thick skin |
@@ -17,7 +18,8 @@ Gen 1 mods were humanity's first attempt at making our earth-adapted bodies more
 | Chameleon Skin | +2 to stealth | |
 | Regeneration | +1 SP every 30s minute (5 rounds of combat) up to max SP | | 
 
-** Side-effects **
+**Side-effects**
+
 | Name      | Description |
 | --------- | ----------- |
 | Unsightly | -2 to charisma |
