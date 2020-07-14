@@ -28,7 +28,7 @@ Gen 1 mods were humanity's first attempt at making our earth-adapted bodies more
 | Clunky | -2 to stealth |
 | Disorienting | -2 to perception |
 
-## Gen 2
+### Gen 2
 
 Gen 2 mods are were refined versions of the original modifications. Used widely among Earthen Vanir class. Incredibly expensive, but no side-effects.
 [600 credits]
