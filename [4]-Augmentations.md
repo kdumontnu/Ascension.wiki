@@ -4,7 +4,9 @@ There are two types of genetic modifications, gen 1 and gen 2.
 
 ### Gen 1
 
-Gen 1 mods were humanity's first attempt at making our earth-adapted bodies more suitable to conditions on other planets. Largely derived from genetic material found in the natural Earthen world, these aggressive early genetic modifications were effective but came with significant side-effects. [Choose one mod from the benefits column and one from the side-effects column for each mod. Cost for any mod is 200 credits]
+Gen 1 mods were humanity's first attempt at making our earth-adapted bodies more suitable to conditions on other planets. Largely derived from genetic material found in the natural Earthen world, these aggressive early genetic modifications were effective but came with significant side-effects. 
+
+[Choose one mod from the benefits column and one from the side-effects column for each mod. Cost for any mod is 200 credits]
 
 **Benefits**
 
@@ -33,6 +35,7 @@ Gen 1 mods were humanity's first attempt at making our earth-adapted bodies more
 ### Gen 2
 
 Gen 2 mods are were refined versions of the original modifications. Used widely among Earthen Vanir class. Incredibly expensive, but no side-effects.
+
 [500 credits for the first mod, each new mod doubles in price (ex. second mod is 1000 credits, third is 2000). Cannot stack the same attribute/skill twice.]
 
 +2 to any attribute or skill
