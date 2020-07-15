@@ -1,6 +1,12 @@
+## [Envoy | Ambassador | Leader](https://www.starjammersrd.com/classes/envoy/)
+
+The envoy usually is good with people. Charisma is high, but there are also lots of buffs that help during combat, for instance inspiration, feint attacks, etc.
+
 ## [Biologist | Biohacker](https://www.starjammersrd.com/classes/biohacker/)
 
 The biohacker uses medical knowledge to augment her allies and inhibit her foes, often using injection weapons.
+
+Check out [drugs](https://www.starjammersrd.com/equipment/drugs-medicinals-and-poisons/drugs/), [serums](https://www.starjammersrd.com/equipment/magic-items/serums/), and [poisons](https://www.starjammersrd.com/equipment/drugs-medicinals-and-poisons/poisons/)
 
 ## [Mechanic | Engineer | Inventor](https://www.starjammersrd.com/classes/mechanic/)
 
@@ -14,10 +20,10 @@ Thoroughly familiar with weapons of war, the soldier is ready to wreak havoc whe
 
 The operative has the skills to complete almost any mission requiring stealth and discretion, whether it be simple espionage or messy wet work.
 
-## Worker | Miner
+## [Worker | Miner | Martial Artist](https://www.starjammersrd.com/classes/vanguard/)
 
-Strength + Culture Knowledge, good w/ melee [Specifices TBD]
+Strength + Will. Good w/ melee. Using the vanguard class from starjammer. 
 
 ## Doctor | Medic
 
-TBD
+There is a [fan-built class](https://www.reddit.com/r/starfinder_rpg/comments/8jw8ks/new_class_medic/) for medic, but the "Starfinder" way of building a medic is to do it as an [archtype](https://www.starjammersrd.com/classes/class-archetypes/), where you can swap out some of your class skills for the [medic skills](https://www.starjammersrd.com/classes/class-archetypes/medic/). I'm also okay with swapping out class skills for the ones in the fan-made class too. Doctor will probably pair well with a lot of classes, like envoy (doctor), biologist (virologist?), worker (paramedic), soldier (medic), or mechanic (biohacker). Not so much operative though.
