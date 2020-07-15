@@ -22,6 +22,8 @@ The operative has the skills to complete almost any mission requiring stealth an
 
 ## [Worker | Miner | Martial Artist](https://www.starjammersrd.com/classes/vanguard/)
 
+Change and decay are the only universal constants, and your understanding of these principles makes you a force of nature: a juggernaut brimming with fundamental energies that allow you to hold the front line of any conflict and turn your own injuries into strength.
+
 Strength + Will. Good w/ melee. Using the vanguard class from starjammer, which relies primarily on "entropy points". 
 
 ## Doctor | Medic
