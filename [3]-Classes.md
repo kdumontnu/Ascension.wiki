@@ -22,7 +22,7 @@ The operative has the skills to complete almost any mission requiring stealth an
 
 ## [Worker | Miner | Martial Artist](https://www.starjammersrd.com/classes/vanguard/)
 
-Strength + Will. Good w/ melee. Using the vanguard class from starjammer. 
+Strength + Will. Good w/ melee. Using the vanguard class from starjammer, which relies primarily on "entropy points". 
 
 ## Doctor | Medic
 
