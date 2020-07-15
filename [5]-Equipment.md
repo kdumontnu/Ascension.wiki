@@ -6,4 +6,8 @@ All characters start with 1000 credits that you can spend or save.
 
 I'll also provide some very weak weapons the team can fight over when you land in case you don't buy one (clubs, a single blaster).
 
-https://www.starjammersrd.com/equipment/
+I'd recommend using the [starfinder rulebook](https://thetrove.net/Books/Starfinder/Core/Starfinder%20-%20Core%20Rulebook.pdf) (pg 166) for this looking at equipment.
+
+Also here, but not as clear imo https://www.starjammersrd.com/equipment/
+
+If you want any other items, let me know and we'll add some stats.
