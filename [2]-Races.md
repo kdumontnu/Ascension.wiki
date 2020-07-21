@@ -44,7 +44,7 @@ avg 5-6ft tall
 
 [Aesyr class only]
 
-**+1000 credits** 
+**+500 credits** 
 
 [Vanir class only]
 
