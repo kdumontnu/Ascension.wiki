@@ -62,7 +62,7 @@ I think we'll get rid of the rule preventing multiple mods to one body part, pro
 | Auto-injection | 2 | 400 | Arm |
 | 5G connection | 3 | 500 | Brain |
 
-**Embedded Encyclopedia** - data link grants +1 to checks on either Culture, Life Science, Physical Science, or Mysticism?
+**Embedded Encyclopedia** - data link grants +2 to checks on either Culture, Life Science, Physical Science, or Mysticism. Must select in advance.
 
 **Targeting System** - eye implant that highlights and tracks a target once seen. +1 to AC checks against that target. 
 
