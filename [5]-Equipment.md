@@ -2,7 +2,7 @@ All equipment from the Starfinder's guide is available, except those with strong
 
 If you want to add anything else, definitely let me know.
 
-All characters start with 1000 credits that you can spend or save.
+All characters start with 1250 credits that you can spend or save.
 
 I'll also provide some very weak weapons the team can fight over when you land in case you don't buy one (clubs, a single blaster).
 
