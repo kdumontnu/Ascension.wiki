@@ -26,7 +26,7 @@ To get from ability score to dice-rolls:
 
 Modifier = floor((Ability Score - 10)/2). Then d20 roll + relevant modifier.
 
-Changes from Starfinder: we're only using 5 free points at the end, not 10, and we're not doing themes.
+Changes from Starfinder: we're only using 8 free points at the end, instead of 10.
 
 ## Earthers
 
